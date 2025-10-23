@@ -1,0 +1,52 @@
+@media(min-width:320px) and (max-width:576px){
+    .logo-img{
+        width: 50%;
+    }
+}
+input[type="radio"] {
+    display: none;
+}
+
+/* Style the selected thumbnail */
+input[type="radio"]:checked + label {
+    background-color: #0aad0a !important;
+    border-color: #0aad0a !important;
+    color: #fff;
+}
+
+/* Apply the background image to .productModal .zoom based on the checked radio input */
+input[type="radio"]:checked + .zoom img {
+    display: block; /* Display the image */
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+/* Hide other images */
+input[type="radio"] + .zoom img {
+    display: none;
+}
+
+.logo-img{
+    width: 130px !important;
+    height: 50px !important;
+}
+
+.cta-btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: white;
+    color: #2a9d8f;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 50px;
+    transition: all 0.3s;
+}
+        
+.cta-btn:hover {
+    background-color: #f1f8f7;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}

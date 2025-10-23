@@ -1,0 +1,127 @@
+{% extends 'web/base.html' %} {% load static %} {% block title %}About{%endblock%} 
+{% block content %}
+<!-- section -->
+<section class="mt-lg-14 mt-8">
+  <!-- container -->
+  <div class="container">
+    <!-- row -->
+    <div class="row">
+      <!-- col -->
+      <div class="offset-lg-1 col-lg-10 col-12">
+        <div class="row align-items-center mb-14">
+          <div class="col-md-6">
+            <!-- text -->
+            <div
+              class="ms-xxl-14 me-xxl-15 mb-8 mb-md-0 text-center text-md-start"
+            >
+              <h1 class="mb-6 display-5">Transform Your Space with Elegant Furniture</h1>
+              <p class="mb-0 lead">
+                By powering the future of grocery with our retail partners, we
+                give everyone access to the food they love and more time to
+                enjoy it together.
+              </p>
+            </div>
+          </div>
+          <!-- col -->
+          <div class="col-md-6">
+            <div class="me-6">
+              <!-- img -->
+              <img
+                src="{% static 'web/images/about/hero_img.png' %}"
+                alt=""
+                class="img-fluid rounded"
+              />
+            </div>
+          </div>
+        </div>
+        <!-- row -->
+        <div class="row mb-12">
+          <div class="col-12">
+            <div class="mb-8">
+              <!-- heading -->
+              <h2>How can help you ?</h2>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <!-- card -->
+            <div class="card bg-light mb-6 border-0">
+              <!-- card body -->
+              <div class="card-body p-8">
+                <div class="mb-4">
+                  <!-- img -->
+                </div>
+                <h4> Product Inquiries</h4>
+                <p>Looking for information about our organic and food products? We're happy to assist you in finding the perfect options for your needs. Our team is passionate about our products.</p>
+                <!-- btn -->
+              </div>
+
+            </div>
+          </div>
+          <div class="col-md-4">
+            <!-- card -->
+            <div class="card bg-light mb-6 border-0">
+              <!-- card body -->
+              <div class="card-body p-8">
+                <div class="mb-4">
+                  <!-- img -->
+                </div>
+                <h4>Order Assistance</h4>
+                <p>If you have questions about an existing order or need assistance with the ordering process, our customer support team is ready to assist. We aim to ensure your shopping.</p>
+                <!-- btn -->
+              </div>
+
+            </div>
+          </div>
+          <div class="col-md-4">
+            <!-- card -->
+            <div class="card bg-light mb-6 border-0">
+              <!-- card body -->
+              <div class="card-body p-8">
+                <div class="mb-4">
+                  <!-- img -->
+                </div>
+                <h4> Billing and Payments</h4>
+                <p>For inquiries related to billing, payments, or any financial matters, please contact our dedicated billing department. We'll address your concerns promptly and professionally.</p>
+                <!-- btn -->
+              </div>
+
+            </div>
+          </div>
+          <div class="col">
+            <!-- text -->
+            <p>For assistance using Cabvera services, please visit our <a href="#">Help Center</a></p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- section -->
+<section class="bg-success py-14">
+  <div class="container">
+    <div class="row justify-content-center">
+      <!-- col -->
+      <div class="col-lg-10">
+        <div class="row justify-content-center">
+          <!-- text content -->
+          <div class="col-12 text-white mb-8 text-center">
+            <h2 class="text-white mb-4 display-6">
+              Elevate Your Kitchen Experience
+            </h2>
+            <p>
+              Discover our premium collection of kitchen accessories designed to inspire creativity and excellence in your culinary journey.
+            </p>
+          </div>
+          <!-- button container -->
+          <div class="col-12 text-center">
+            <a href="{% url 'web:shop' %}" class="btn btn-light cta-btn">Shop Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+{% endblock content %}
